@@ -20,9 +20,7 @@ Additionally, if you could consider giving my repository a star🌟, that would 
 
 ## Popular Datasets
 <a id="Datasets"></a>
-The following colors represent different sign languages: 🟥 CSL, 🟦 DGS, 🟨 ASL, 🟪 RSL, 🟧 BSL, 🟩 Auslan, 🌈 MSL
-
-[//]: # (🟫 ISL, )
+The following colors represent different sign languages: 🟥 CSL, 🟦 DGS, 🟨 ASL, 🟪 RSL, 🟧 BSL, 🟩 Auslan, 🌈 MSL, 🟫 ISL
 
 - Large-scale sign language dataset:
   - 🟨 **YouTube-ASL**: 984 hours of videos for pre-training a robust sign language model. [[Paper](https://arxiv.org/pdf/2306.15162)][[Link](https://github.com/google-research/google-research/tree/master/youtube_asl)]
@@ -37,6 +35,7 @@ The following colors represent different sign languages: 🟥 CSL, 🟦 DGS, �
   - 🟪 **Slovo**: 15,300 and 5,100 video segments in the train and test splits, respectively. [[Link](https://github.com/hukenovs/slovo)]
   - 🟩 **ASL Citizen**: 40,154, 10,304, 32,941 video segments in train, val and test splits, respectively. [[Link](https://www.microsoft.com/en-us/research/project/asl-citizen/)]
   - 🟩 **Auslan-Daily**: 1,800, 600, 600 video segments in train, val and test splits, respectively. [[Link](https://uq-cvlab.github.io/Auslan-Daily-Dataset/)]
+  - 🟫 **FDMSE-ISL**: 20,016, 4,003, 16,014 video segments in train, val and test splits, respectively. [[Link](https://cs.rkmvu.ac.in/~isl/dataset)]
 
 - Continue sign language recognition benchmarks:
   - 🟦 **Phoenix-2014**: 5,672, 540 and 629 video segments in the train, dev, and test splits, respectively. [[Link](https://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX/)]
